@@ -16,16 +16,16 @@ I transform raw data into actionable insights through analytics, visualization, 
 - 🐍 Experienced with Excel, Power BI, SQL, Tableau and Python
 - 🌱 Currently learning Advanced Analytics, Machine Learning & AI Automation
 - 💡 Interested in Business Intelligence, Predictive Analytics and Data Engineering
-- 📫 Reach me: egevic4conk@gmail.com
+- 📫 **How to reach me:**  egevic4conk@gmail.com
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Data Analysis
+- Microsoft Excel
 - Python
 - SQL
-- Microsoft Excel
 - Statistics
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
@@ -52,14 +52,17 @@ I transform raw data into actionable insights through analytics, visualization, 
 ---
 
 ## 📂 Featured Projects
+#### 1.SaaS E-Commerce Customer Retention & Channel Analysis
+> **Tools:** `Excel``Power BI` `DAX` `Power Query`
+* **Business Problem:** Stakeholders lacked visibility into repeat purchase drivers and marketing channel ROI across customer cohorts.
+* **Solution:** Built a star-schema dimensional model and automated ETL pipeline to track customer lifetime value (CLV), churn rates, and conversion funnels.
+* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve repeat purchase rates.
 
-### 📈 Sales Performance Dashboard
-- Developed an interactive Power BI dashboard to track KPIs and sales trends.
-- Reduced reporting time through automation.
+---
 
-### 🛒 Customer Segmentation Analysis
-- Applied data analysis techniques to identify customer groups and purchasing behaviors.
-- Generated actionable recommendations for targeted marketing.
+### 🛒 Global Software Sales Retailer Analysis. 
+- Applied data analysis techniques to Investigate which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
+- Generated actionable recommendations for targeted products.
 
 ### 📊 Data Cleaning & Visualization
 - Cleaned large datasets using Microsoft Excel.
