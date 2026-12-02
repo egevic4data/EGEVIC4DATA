@@ -13,10 +13,10 @@ I transform raw data into actionable insights through analytics, visualization, 
 
 - 📊 Data Analyst with a passion for solving business problems using data
 - 📈 Skilled in data cleaning, exploration, visualization, and reporting
-- 🐍 Experienced with Python, SQL, Excel, and Power BI
+- 🐍 Experienced with Excel, Power BI, Python, SQL and Tableau
 - 🌱 Currently learning Advanced Analytics & Machine Learning
 - 💡 Interested in Business Intelligence, Data Engineering, and Predictive Analytics
-- 📫 Reach me: your.email@example.com
+- 📫 Reach me: egevic4conk@gmail.come
 
 ---
 
@@ -62,8 +62,8 @@ I transform raw data into actionable insights through analytics, visualization, 
 - Generated actionable recommendations for targeted marketing.
 
 ### 📊 Data Cleaning & Visualization
-- Cleaned and analyzed large datasets using Python (Pandas).
-- Built visual reports to communicate key insights.
+- Cleaned large datasets using Microsoft Excel.
+- Built visual reports to communicate key insights with Power BI.
 
 ---
 
@@ -87,7 +87,7 @@ I transform raw data into actionable insights through analytics, visualization, 
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/egevicdata77
-- 📧 Email: egevic4conk@yahoo.com
+- 📧 Email: egevic4conk@gmail.com
 - 🌐 Portfolio: https://yourportfolio.com
 
 ---
