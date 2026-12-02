@@ -16,7 +16,7 @@ I transform raw data into actionable insights through analytics, visualization, 
 - 🐍 Experienced with Excel, Power BI, SQL, Tableau and Python
 - 🌱 Currently learning Advanced Analytics, Machine Learning & AI Automation
 - 💡 Interested in Business Intelligence, Predictive Analytics and Data Engineering
-- 📫 Reach me: egevic4conk@gmail.come
+- 📫 Reach me: egevic4conk@gmail.com
 
 ---
 
