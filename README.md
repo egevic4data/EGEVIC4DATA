@@ -13,9 +13,9 @@ I transform raw data into actionable insights through analytics, visualization, 
 
 - 📊 Data Analyst with a passion for solving business problems using data
 - 📈 Skilled in data cleaning, exploration, visualization, and reporting
-- 🐍 Experienced with Excel, Power BI, Python, SQL and Tableau
-- 🌱 Currently learning Advanced Analytics & Machine Learning
-- 💡 Interested in Business Intelligence, Data Engineering, and Predictive Analytics
+- 🐍 Experienced with Excel, Power BI, SQL, Tableau and Python
+- 🌱 Currently learning Advanced Analytics, Machine Learning & AI Automation
+- 💡 Interested in Business Intelligence, Predictive Analytics and Data Engineering
 - 📫 Reach me: egevic4conk@gmail.come
 
 ---
