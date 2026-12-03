@@ -54,14 +54,11 @@ I transform raw data into actionable insights through analytics, visualization, 
 #### 1.Global Software Sales Retailer Analysis.
 > **Tools:** `Excel``Power BI` `DAX` `Power Query`
 * **Business Problem:** Stakeholders lacked visibility into repeat purchase drivers and marketing channel ROI across customer cohorts.
-* **Solution:** Built a Dashboard with charts, KPI Cards and Slicers to track customer lifetime value (CLV), churn rates, Customer Loyalty, Purchase Behavior, Revenue and Customer Retention Drivers. 
-* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve repeat purchase rates.
+* **Solution:** Applied data analysis techniques to Investigate which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
+
+* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve improve revenue, customer loyalty, overall business profitability and repeat purchase rates.
 
 ---
-
-### 🛒 Global Software Sales Retailer Analysis. 
-- Applied data analysis techniques to Investigate which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
-- Generated actionable recommendations for targeted products.
 
 ### 📊 Data Cleaning & Visualization
 - Cleaned large datasets using Microsoft Excel.
