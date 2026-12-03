@@ -51,10 +51,10 @@ I transform raw data into actionable insights through analytics, visualization, 
 ---
 
 ## 📂 Featured Projects
-#### 1.SaaS E-Commerce Customer Retention & Channel Analysis
+#### 1.Global Software Sales Retailer Analysis.
 > **Tools:** `Excel``Power BI` `DAX` `Power Query`
 * **Business Problem:** Stakeholders lacked visibility into repeat purchase drivers and marketing channel ROI across customer cohorts.
-* **Solution:** Built a star-schema dimensional model and automated ETL pipeline to track customer lifetime value (CLV), churn rates, and conversion funnels.
+* **Solution:** Built a Dashboard with charts, KPI Cards and Slicers to track customer lifetime value (CLV), churn rates, Customer Loyalty, Purchase Behavior, Revenue and Customer Retention Drivers. 
 * **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve repeat purchase rates.
 
 ---
