@@ -42,9 +42,9 @@ I transform raw data into actionable insights through analytics, visualization, 
 - SQL Server
 
 ### Tools & Technologies
+- Google Sheets
 - Jupyter Notebook
 - Git & GitHub
-- Google Sheets
 - Power Query
 - DAX
 
@@ -76,8 +76,8 @@ I transform raw data into actionable insights through analytics, visualization, 
 
 ## 🎯 Current Goals
 
-- Strengthen Machine Learning skills
-- Build end-to-end analytics projects
+ - Build end-to-end analytics projects
+ - Strengthen Machine Learning skills
 - Contribute to open-source data projects
 - Earn industry-recognized data certifications
 
