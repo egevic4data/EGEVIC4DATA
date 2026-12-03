@@ -1,6 +1,4 @@
-### Hi Am Egevic4Data 
-
-**egevic4data/EGEVIC4DATA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi I'm Egevic4Data 
 
 ### Data Analyst | Business Intelligence Enthusiast | Data-Driven Problem Solver
 
