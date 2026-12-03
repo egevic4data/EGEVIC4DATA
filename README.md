@@ -1,6 +1,5 @@
-### Hi I'm Egevic4Data 
-
-### Data Analyst | Business Intelligence Enthusiast | Data-Driven Problem Solver
+ 
+### Egesie Vincent Chinomso | Data Analyst | Business Intelligence Enthusiast | Data-Driven Problem Solver
 
 I transform raw data into actionable insights through analytics, visualization, and storytelling. Passionate about uncovering trends, optimizing processes, and supporting data-driven decision-making.
 
