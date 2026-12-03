@@ -1,7 +1,7 @@
  
 ### Egesie Vincent Chinomso | Data Analyst | Business Intelligence Enthusiast | Data-Driven Problem Solver
 
-I transform raw data into actionable insights through analytics, visualization, and storytelling. Passionate about uncovering trends, optimizing processes, and supporting data-driven decision-making.
+Hey there! I’m Egesie Vincent Chinomso, also known as Egevic4Data. I transform raw data into actionable insights through analytics, visualization, and storytelling. Passionate about uncovering trends, optimizing processes, and supporting data-driven decision-making.
 
 ---
 
@@ -53,7 +53,7 @@ I transform raw data into actionable insights through analytics, visualization, 
 * **Business Problem:** Stakeholders lacked visibility into repeat purchase drivers and marketing channel ROI across customer cohorts.
 * **Solution:** Applied data analysis techniques to Investigate which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
 
-* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve improve revenue, customer loyalty, overall business profitability and repeat purchase rates.
+* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve revenue, customer loyalty, overall business profitability and repeat purchase rates.
 
 ---
 
@@ -76,7 +76,7 @@ I transform raw data into actionable insights through analytics, visualization, 
 
 - 💼 LinkedIn: https://www.linkedin.com/in/egevicdata77
 - 📧 Email: egevic4conk@gmail.com
-- 🌐 Portfolio: https://yourportfolio.com
+- 🌐 Portfolio:  https://egevic4data.github.io
 
 ---
 
