@@ -47,6 +47,11 @@ Hey there! I’m Egesie Vincent Chinomso, also known as Egevic4Data. I transform
 
 ## 📂 Research and Projects
 #### 1.Global Software Sales Retailer Analysis - A customer behavior Analysis focusing on investigating which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
+> **Tools:** `Excel``Power BI` `DAX` `Power Query`
+* **Business Problem:** Stakeholders lacked visibility into Repeat Purchase Drivers, Promotion & Campaign Effectiveness,	Product Bundling & Cross-Category Purchasing Trends and marketing channel ROI across customer cohorts.
+* **Solution:** Applied data analysis techniques to Investigate which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
+
+* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve revenue, customer loyalty, overall business profitability and repeat purchase rates.
 
 ---
 
