@@ -53,7 +53,7 @@ Hey there! I’m Egesie Vincent Chinomso, also known as Egevic4Data. I transform
 ---
 
 ### Certifications
-- Google Data Analytic Program
+- Google Data Analytics.
 
 ---
 
